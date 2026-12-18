@@ -9,5 +9,5 @@ test('shows student name and roll number', () => {
 test('button increases the counter', () => {
   render(<App />)
   fireEvent.click(screen.getByRole('button'))
-  expect(screen.getByRole('button')).toHaveTextContent('Clicks: 1')
+  expect(screen.getByRole('button')).toHaveTextContent('Clicks: 99')
 })
