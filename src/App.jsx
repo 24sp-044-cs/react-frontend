@@ -7,7 +7,7 @@ export default function App() {
     <div className="app">
       <h1>Cloud Computing Course Project</h1>
       <h2>Rehmat Ali - 24sp-044-cs</h2>
-      <p>Version 1.0</p>
+       <p>Version 2.0 - Updated by Jenkins CI/CD</p>
       <button onClick={() => setCount(count + 1)}>Clicks: {count}</button>
     </div>
   )
